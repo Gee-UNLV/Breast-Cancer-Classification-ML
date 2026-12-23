@@ -31,3 +31,47 @@ This project was developed for an undergraduate Computer Science machine learnin
 - Experimented with feature selection and model optimization.
 
 The original academic project was developed collaboratively and included AI-assisted programming. Future independent improvements will be documented separately to demonstrate continued technical development.
+
+## Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| Python | Programming and machine learning implementation |
+| Pandas | Data loading, manipulation, and analysis |
+| NumPy | Numerical operations |
+| Scikit-learn | Data preprocessing, classification, and model evaluation |
+| Matplotlib | Data visualization and performance analysis |
+| Seaborn | Statistical visualization and correlation analysis |
+| Git & GitHub | Version control and project documentation |
+
+## Methodology
+
+### 1. Data Loading
+
+The breast cancer dataset was loaded into a Pandas DataFrame for analysis and preprocessing.
+
+### 2. Feature Selection
+
+Relevant numerical tumor characteristics were selected as input features (X), while the known diagnosis was assigned as the target variable (y).
+
+### 3. Data Preprocessing
+
+MinMaxScaler was used to normalize numerical features and reduce the influence of differences in feature magnitude on distance-based classification.
+
+### 4. Model Development
+
+Multiple K-Nearest Neighbors (KNN) configurations were explored, including:
+
+- A baseline model using three features.
+- An expanded model using ten features.
+- An experimental model incorporating Principal Component Analysis (PCA).
+
+### 5. Hyperparameter Tuning
+
+Different values of K were evaluated to investigate how the number of nearest neighbors affected classification accuracy.
+
+### 6. Model Evaluation
+
+Cross-validation, accuracy scores, and confusion matrices were used to examine model performance.
+
+The original evaluation methodology will be revisited during future independent development to address data leakage and improve the reliability of performance measurements.
