@@ -74,4 +74,4 @@ Different values of K were evaluated to investigate how the number of nearest ne
 
 Cross-validation, accuracy scores, and confusion matrices were used to examine model performance.
 
-The original evaluation methodology will be revisited during future independent development to address data leakage and improve the reliability of performance measurements.
+The original evaluation methodology has limitations, including potential data leakage during preprocessing and evaluation on training data. The reported results should therefore be interpreted within the context of an academic machine learning project.
