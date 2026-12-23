@@ -19,7 +19,7 @@ from sklearn.preprocessing import StandardScaler
 from sklearn.metrics import RocCurveDisplay, ConfusionMatrixDisplay
 
 # reads data into pandas dataframe
-data = pd.read_csv('data.csv')
+data = pd.read_csv("data/breast_cancer_data.csv")
 
 # stores features and targets in separate dataframes
 X = data.loc[:, 'radius_mean':'fractal_dimension_worst']

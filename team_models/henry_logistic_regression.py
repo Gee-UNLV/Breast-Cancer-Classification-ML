@@ -19,7 +19,7 @@ from sklearn.metrics import accuracy_score, confusion_matrix
 from sklearn.preprocessing import StandardScaler
 
 # Load the dataset
-data = pd.read_csv('data.csv')
+data = pd.read_csv("data/breast_cancer_data.csv")
 
 # Select relevant features and the target
 x = data[['radius_mean', 'texture_mean', 'compactness_mean',

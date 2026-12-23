@@ -4,7 +4,7 @@ import seaborn as sns
 import numpy as np
 
 # load dataset
-df = pd.read_csv('breast_cancer_data.csv')
+df = pd.read_csv('data/breast_cancer_data.csv')
 
 # Diagnosis Distribution
 # map diagnosis values
@@ -22,7 +22,7 @@ plt.tight_layout()
 plt.show()
 
 
-df = pd.read_csv('breast_cancer_data.csv')
+df = pd.read_csv('data/breast_cancer_data.csv')
 
 # make sure diagnosis is numeric (if not already)
 df['diagnosis'] = df['diagnosis'].map({'M': 1, 'B': 0})

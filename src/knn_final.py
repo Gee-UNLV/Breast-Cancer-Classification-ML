@@ -38,7 +38,7 @@ def check_k_values(X, y, k_list):
     return best_k, best_accuracy, accuracy_scores
 
 # load data
-df = pd.read_csv("breast_cancer_data.csv")
+df = pd.read_csv("data/breast_cancer_data.csv")
 
 # encode 'diagnosis' (M=1, B=0)
 df['diagnosis'] = df['diagnosis'].map({'M': 1, 'B': 0})
